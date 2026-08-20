@@ -1,0 +1,79 @@
+/* Services Grid Layout */
+.services-overview-grid {
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+
+.services-overview-grid .grid-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.services-overview-grid .info-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    background: var(--bg-color);
+    border-radius: 1rem;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.services-overview-grid .info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--card-shadow-hover);
+}
+
+.services-overview-grid .icon-emoji {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.services-overview-grid .card-name {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    color: var(--text-color);
+}
+
+.services-overview-grid .card-info {
+    color: var(--text-color-secondary);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Ensure equal heights and widths */
+.services-overview-grid .doctors-detailed-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+}
+
+/* Override any conflicting styles */
+.services-overview-grid .specialists-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .services-overview-grid .grid-layout,
+    .services-overview-grid .doctors-detailed-grid,
+    .services-overview-grid .specialists-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem;
+        padding: 0 1rem;
+    }
+
+    .services-overview-grid {
+        padding: 1rem;
+        margin: 1rem auto;
+    }
+
+    .services-overview-grid .info-card {
+        padding: 1.5rem;
+    }
+}

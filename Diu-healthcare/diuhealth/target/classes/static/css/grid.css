@@ -1,0 +1,36 @@
+.grid-layout {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(1, minmax(0, 1fr)); 
+}
+
+
+.specialists-grid, .doctors-detailed-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Specific override for services grid */
+.services-overview-grid .grid-layout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.news-updates-grid{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.admin-stats-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background-color: var(--bg-color);
+    border-radius: 1rem;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+    transition: background-color var(--transition-speed) ease; 
+}
+.doctors-detailed-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr)); 
+}

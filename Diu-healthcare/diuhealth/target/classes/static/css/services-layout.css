@@ -1,0 +1,35 @@
+.services-overview-grid {
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+
+/* Force 2x2 grid layout */
+.services-overview-grid .grid-layout {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Equal height cards */
+.services-overview-grid .info-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2.5rem 2rem;
+    background: var(--bg-color);
+    border-radius: 1rem;
+    box-shadow: var(--card-shadow);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .services-overview-grid .grid-layout {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem;
+    }
+}

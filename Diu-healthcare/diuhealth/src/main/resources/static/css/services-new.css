@@ -1,0 +1,57 @@
+/* Services section styling */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2962ff;
+    margin-bottom: 2rem;
+    font-weight: 600;
+}
+
+.services-overview-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.services-grid-container {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 1.5rem;
+    justify-content: space-between;
+    margin-top: 2rem;
+}
+
+.services-overview-grid .info-card {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1.5rem;
+    background: var(--bg-color);
+    border-radius: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Override any conflicting styles */
+.services-overview-grid .doctors-detailed-grid,
+.services-overview-grid .specialists-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+}
+
+/* Ensure equal height and width */
+.services-overview-grid .info-card {
+    aspect-ratio: 1;
+    width: 100%;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .services-overview-grid .grid-layout,
+    .services-overview-grid .doctors-detailed-grid,
+    .services-overview-grid .specialists-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
